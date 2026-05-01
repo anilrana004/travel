@@ -1,0 +1,27 @@
+{
+  "overview": "EternaWings is a production-grade travel and trekking website for the Indian Himalayas, covering Uttarakhand and Himachal Pradesh treks and sacred yatras. It features a full booking flow, trek detail pages, user dashboard, admin management, blog, gallery, and more — all under the EternaWings brand with the tagline 'Where Every Peak Tells a Story'.",
+  "features": [
+    "40 trek pages covering Uttarakhand and Himachal Pradesh",
+    "11 sacred yatra pilgrimage pages",
+    "5-step booking flow with payment integration",
+    "User dashboard for managing bookings",
+    "Admin dashboard for managing treks, blogs, bookings, and queries",
+    "Homepage with hero carousel, search panel, season tabs, testimonials, and more",
+    "Blog with 10 pre-written long-form articles",
+    "Gallery with 60+ real location-matched images",
+    "Corporate and school trek landing pages",
+    "PWA-ready with offline support"
+  ],
+  "category": "travel-tourism",
+  "tags": [
+    "travel",
+    "trekking",
+    "himalayas",
+    "uttarakhand",
+    "himachal-pradesh",
+    "yatra",
+    "booking",
+    "adventure"
+  ],
+  "last_updated": "2026-04-28T11:15:08.379Z"
+}
