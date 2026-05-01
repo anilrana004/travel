@@ -339,12 +339,12 @@ export default function Footer() {
             © {year} EternaWings. All Rights Reserved. &nbsp;|&nbsp; GST:
             05AAACE0000A1Z5 &nbsp;|&nbsp; Built with{" "}
             <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(hostname)}`}
+              href={`https://omnistack.co.in?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(hostname)}`}
               style={{ color: "var(--ew-orange)", textDecoration: "none" }}
               target="_blank"
               rel="noopener noreferrer"
             >
-              caffeine.ai
+              omnistack.co.in
             </a>
           </p>
           <div className="flex flex-wrap items-center gap-3 justify-center">
